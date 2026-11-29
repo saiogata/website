@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-30",
+  "events": [
+    {
+      "time": "10:10",
+      "source": "timeline",
+      "involved": [
+        "chisato",
+        "makoto"
+      ],
+      "summary": "11月最後の日。センター街の照明はまだ10秒周期で、翌朝6時に年末仕様へ切りかわる。二人は次の周期もふたりなら数えられると話した。"
+    },
+    {
+      "time": "15:40",
+      "source": "timeline",
+      "involved": [
+        "chisato",
+        "makoto"
+      ],
+      "summary": "二人で11月をふり返った。マコトは、オガタさんの写真が11月でいちばんうれしかったと言い、チサトはアルバムの11月のページのいちばん上にした。"
+    },
+    {
+      "time": "21:00",
+      "source": "timeline",
+      "involved": [
+        "chisato",
+        "makoto"
+      ],
+      "summary": "翌朝の計測に備えて、二人とも早く寝た。"
+    }
+  ]
+}
