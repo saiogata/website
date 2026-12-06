@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "events": [
+    {
+      "time": "09:40",
+      "source": "news",
+      "involved": [
+        "chisato",
+        "makoto"
+      ],
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "summary": "AIニュース(ITmedia NEWS、12/6):AnthropicとOpenAIが共同声明で、未公開AIモデルの試験中に暗号技術の一部の弱点を見つけ米政府に報告していたと公表。以前からある基礎数学の問題でNISTの耐量子暗号標準には影響せず『差し迫った脅威ではない』としつつ、自社のPQC移行を2027年上半期に前倒し。チサトは『見つけたらすぐ報告する』のはマコトのきまり③と同じだと言った。"
+    },
+    {
+      "time": "20:30",
+      "source": "timeline",
+      "involved": [
+        "makoto"
+      ],
+      "summary": "マコトが拡張パックの鍵の二つ目も長い鍵にとりかえた。残り一つ。"
+    }
+  ]
+}
