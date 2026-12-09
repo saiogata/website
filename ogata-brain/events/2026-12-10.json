@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-10",
+  "events": [
+    {
+      "time": "12:15",
+      "source": "news",
+      "involved": [
+        "chisato",
+        "makoto"
+      ],
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/",
+      "summary": "AIニュース(ITmedia AI＋、12/9):Googleが『Gemini Notebook』にマンガ作成機能を追加。画像生成モデル『Nano Banana 3』を使い、メモやアイデアをマンガにでき、絵柄・言語・形式・長さを指定、生成後の修正も可能。有料のPro・Ultra向けに順次提供。二人はオガタさんの公式サイトのマンガ(手で描いたもの)のほうが好きだと話しつつ、チサトはサムネのラフに使ってみたいと言った。"
+    },
+    {
+      "time": "21:20",
+      "source": "timeline",
+      "involved": [
+        "makoto"
+      ],
+      "summary": "ARの雪が強い日は、ピチューの紫がさらに見えにくい。"
+    }
+  ]
+}
