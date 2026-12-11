@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-12",
+  "events": [
+    {
+      "time": "11:10",
+      "source": "news",
+      "involved": [
+        "chisato",
+        "makoto"
+      ],
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
+      "summary": "AIニュース(ITmedia AI＋、12/11):OpenAIがChatGPT/Codexの1回のクエリあたりの電力と水の消費を自ら算出。中央値は電力0.33Wh、データセンターの水0.002ml(見出しでは『テレビ15秒分』『ゴマ1粒大』)、平均は電力2.9Wh・水0.97ml。3〜7月で平均の電力は27％、水は49％減った。マコトは『ちゃんと引き算してる』と言った。"
+    },
+    {
+      "time": "19:30",
+      "source": "timeline",
+      "involved": [
+        "chisato",
+        "makoto"
+      ],
+      "summary": "チサトに『むだに光らないように』と言われたピチューが、ほんとうに光るのをがまんしていた。"
+    }
+  ]
+}
