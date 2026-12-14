@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-15",
+  "events": [
+    {
+      "time": "12:20",
+      "source": "news",
+      "involved": [
+        "chisato",
+        "makoto"
+      ],
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
+      "summary": "AIニュース(ITmedia AI＋、12/14):OpenAIのプロダクト責任者が、利用枠をすぐ使い切るという不満に対し『GPT-6.3 Astra』の推論設定をlowかmediumで使うよう勧めた。Artificial Analysisの評価では6.3 Astraのmediumが57ポイントで、前モデルGPT-6.2 Solのmaxと同点。マコトは『全力じゃなくても、ちゃんと届く』と言った。"
+    },
+    {
+      "time": "18:10",
+      "source": "timeline",
+      "involved": [
+        "chisato",
+        "makoto"
+      ],
+      "summary": "チサトがプレゼントの雪景色の雪のつぶを半分に減らした。少ないほうが一粒ずつゆっくり見られる。マコトは『静かで、オガタさんっぽい』と言った。"
+    }
+  ]
+}
