@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-21",
+  "events": [
+    {
+      "time": "12:20",
+      "source": "news",
+      "involved": [
+        "chisato",
+        "makoto"
+      ],
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "summary": "AIニュース(ITmedia NEWS、12/19):OpenAIが、聞き取り・発話と映像認識を同時に行う全二重音声AIモデル『GPT-Live-1.2』を発表。ChatGPTのPlus/Pro/Business/Enterpriseで標準音声モデルとして順次提供、iOS・Androidではカメラ映像と画面共有に対応。マコトは『どれか一つでせいいっぱい、見るのはボク、話すのはチサト、分けっこでいい』と言った。"
+    },
+    {
+      "time": "20:20",
+      "source": "timeline",
+      "involved": [
+        "makoto"
+      ],
+      "summary": "クリスマス前の月曜の夜、ツリーのまわりは人が多く、ジーッくん二台がずっと止まっていた。"
+    }
+  ]
+}
