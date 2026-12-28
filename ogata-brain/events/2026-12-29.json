@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-29",
+  "events": [
+    {
+      "time": "12:20",
+      "source": "news",
+      "involved": [
+        "chisato",
+        "makoto"
+      ],
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+      "summary": "ITmedia AI＋の記事『年末年始にAIの勉強はいかが？無料の資料・教材まとめ【2026年版】』(12/28)。無料の資料12点。東大松尾・岩澤研のLLM講座資料(期間限定)、AnthropicのClaude Academy(日本語対応)など。チサトはお正月に勉強、マコトは基礎編から。"
+    },
+    {
+      "time": "17:00",
+      "source": "timeline",
+      "involved": [
+        "chisato",
+        "makoto"
+      ],
+      "summary": "ピチューと照明のすきまの光の合図の今年の練習おさめ。今年は一回もまちがえなかった。マコトは逃げ道リスト(四本)を来年用に保存した。"
+    }
+  ]
+}
